@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+campuscompute
+*.o
+*.dSYM/
+
+# Logs & archives
+logs/*.log
+*.zip
+
+# Coursework PDFs & prompt notes
+*.pdf
+Question.txt
+scripts/set_prompt.sh
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

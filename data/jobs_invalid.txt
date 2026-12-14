@@ -1,0 +1,7 @@
+# Deliberately malformed job file for error-handling tests
+1   0   5   3
+2   -4  3   1      # negative arrival
+3   2   0   4      # zero burst
+4   3   six 2      # non-numeric burst
+1   5   2   1      # duplicate id
+5   6   2          # missing field
